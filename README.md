@@ -21,6 +21,7 @@ This repository serves as a personal collection of my LeetCode solutions. It is 
 ## 💻 Language Used
 
 - C++
+- Python
 
 ## 🔗 LeetCode Profile
 
